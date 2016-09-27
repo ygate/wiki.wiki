@@ -1,4 +1,4 @@
 Welcome to the data hub wiki!
 
-Installation
+[Installation](https://github.com/ygate/wiki/wiki/Installation)
 
